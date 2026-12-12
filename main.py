@@ -35,8 +35,8 @@ Dough: 420g flour, 180ml milk (38C), 7g instant yeast, 50g sugar, 2 eggs (100g),
 1. Whisk milk, yeast, 1 tsp sugar; rest 5-10 min till foamy (flat=dead yeast: restart).
 2. Mix flour, rest of sugar, salt, zest, eggs, yeast milk. Knead 3 min, add butter in 3 lots, knead 6-8 min till smooth/elastic. Sticky is right; add flour 1 tbsp at a time only.
 3. Cover, rise 60-75 min at 24-27C till doubled. Roll 1.5cm thick; cut 8cm rings/3cm holes, reroll scraps once. Proof on parchment 30-40 min till puffy; poke springs back slowly, slight dent stays.
-4. Heat oil to 175C (thermometer). Fry 2-3, 60-75 sec/side, deep golden, centre 90C. Hold 170-180C: hotter=dark/raw, cooler=greasy. Drain on rack 2 min.
-Glaze: whisk 200g icing sugar, 40g butter browned amber/nutty, 45ml warm milk, 5ml vanilla, 2g cinnamon, 1g salt till honey-thick. Dip warm tops, drip, set 10 min. Pillowy, bright, spiced."""
+4. Heat oil to 175C (thermometer). Fry 2-3, 60-75 sec/side, deep golden, centre 90C. Hold 170-180C: hotter=dark/raw, cooler=greasy. Drain 2 min.
+Glaze: whisk 200g icing sugar, 40g butter browned amber/nutty, 45ml warm milk, 5ml vanilla, 2g cinnamon, 1g salt till honey-thick. Dip warm tops, drip, set 10 min. Pillowy, bright, warmly spiced."""
 
 
 def main() -> None:
